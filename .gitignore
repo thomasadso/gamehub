@@ -1,0 +1,8 @@
+# Entornos virtuales de Python
+2_api_python/venv/
+2_api_python/__pycache__/
+2_api_python/*.pyc
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
