@@ -3,7 +3,7 @@
 
 function enviarAnaliticaPython($videojuego_id, $titulo, $calificacion) {
     // Reemplaza esta URL por la URL pública que te dé Railway o Render al desplegar la API Python
-    $url_api_python = "https://tu-api-python.up.railway.app/api/videojuegos";
+    $url_api_python = "https://gamehub-analytics.onrender.com/api/videojuegos";
 
     $datos = [
         "videojuego_id" => (int)$videojuego_id,
