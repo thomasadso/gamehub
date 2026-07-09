@@ -8,8 +8,8 @@ $pdo = obtenerConexionPDO();
 // 1. CONSUMIR SERVICIO DE ANALÍTICA (PYTHON FLASK - MONGODB)
 // =========================================================================
 // NOTA: Cuando despliegues la API en la nube, cambia este localhost por la URL pública.
-$url_estadisticas = "http://localhost:5000/api/estadisticas";
-$url_mejores = "http://localhost:5000/api/mejores-videojuegos";
+$url_estadisticas = "https://gamehub-analytics.onrender.com/api/estadisticas";
+$url_mejores = "https://gamehub-analytics.onrender.com/api/mejores-videojuegos";
 
 $stats_globales = [
     "total_juegos_con_resenas" => 0,
